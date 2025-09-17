@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculadora">
+        <div class="display" id="display">0</div>
+
+        <button class="botao" onclick="limpar()">C</button>
+        <button class="botao" onclick="inverterSinal()">+/-</button>
+        <button class="botao" onclick="porcentagem()">%</button>
+        <button class="botao operador" onclick="operador('/')">/</button>
+
+        <button class="botao" onclick="adicionarDigito('7')">7</button>
+        <button class="botao" onclick="adicionarDigito('8')">8</button>
+        <button class="botao" onclick="adicionarDigito('9')">9</button>
+        <button class="botao operador" onclick="operador('*')">*</button>
+
+        <button class="botao" onclick="adicionarDigito('4')">4</button>
+        <button class="botao" onclick="adicionarDigito('5')">5</button>
+        <button class="botao" onclick="adicionarDigito('6')">6</button>
+        <button class="botao operador" onclick="operador('-')">-</button>
+
+        <button class="botao" onclick="adicionarDigito('1')">1</button>
+        <button class="botao" onclick="adicionarDigito('2')">2</button>
+        <button class="botao" onclick="adicionarDigito('3')">3</button>
+        <button class="botao operador" onclick="operador('+')">+</button>
+        
+        <button class="botao span-2" onclick="adicionarDigito('0')">0</button>
+        <button class="botao" onclick="adicionarPonto()">.</button>
+        <button class="botao operador" onclick="calcular()">=</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
